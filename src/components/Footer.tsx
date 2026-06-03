@@ -43,7 +43,7 @@ export default function Footer() {
           <div className="flex flex-wrap justify-center gap-6 mt-8">
             
             {/* Email — clean envelope SVG */}
-            <a href="mailto:saipatil55603@gmail.com" className="group relative">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=saipatil55603@gmail.com" target="_blank" rel="noopener noreferrer" className="group relative" title="Send Email via Gmail">
               <div className="absolute inset-0 bg-[#ea4335] rounded-full blur opacity-20 group-hover:opacity-40 transition-opacity"></div>
               <div className="relative flex items-center justify-center w-14 h-14 bg-white rounded-full shadow-lg border border-black/5 group-hover:scale-110 transition-transform cursor-pointer">
                 <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ea4335" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
