@@ -12,6 +12,7 @@ interface StickyNoteProps {
   icon?: 'smile' | 'sparkle' | 'none';
   floatDuration?: number;
   dragConstraints?: React.RefObject<any>;
+  isAbsolute?: boolean;
 }
 
 export default function StickyNote({
@@ -25,6 +26,7 @@ export default function StickyNote({
   icon = 'none',
   floatDuration = 4,
   dragConstraints,
+  isAbsolute = true,
 }: StickyNoteProps) {
   const [isDragging, setIsDragging] = useState(false);
 
@@ -53,12 +55,11 @@ export default function StickyNote({
   };
 
   return (
-    /* Outer wrapper: positioned absolutely + CSS float animation on the whole card */
+    /* Outer wrapper: positioned absolutely if isAbsolute is true + CSS float animation on the whole card */
     <div
-      className="absolute animate-float"
+      className={`${isAbsolute ? 'absolute ' : ''}animate-float`}
       style={{
-        left: initialX,
-        top: initialY,
+        ...(isAbsolute ? { left: initialX, top: initialY } : {}),
         animationDuration: `${floatDuration}s`,
         animationDelay: `${delay}s`,
       }}
