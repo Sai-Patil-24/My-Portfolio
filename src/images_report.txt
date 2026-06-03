@@ -1,0 +1,44 @@
+PIL Available: True
+Total files in public: 14
+
+AI for Beginners_page-0001.jpg - Size: 1032.36 KB
+  Dimensions: (3508, 2479) | Format: JPEG | Mode: RGB
+----------------------------------------
+Fundamentals Of AI And ML Certificate.png - Size: 360.19 KB
+  Dimensions: (1069, 756) | Format: PNG | Mode: RGBA
+----------------------------------------
+Programming in JAVA.png - Size: 357.49 KB
+  Dimensions: (1069, 756) | Format: PNG | Mode: RGBA
+----------------------------------------
+Screenshot 2026-06-02 155918.png - Size: 268.26 KB
+  Dimensions: (1384, 979) | Format: PNG | Mode: RGBA
+----------------------------------------
+Screenshot 2026-06-02 155934.png - Size: 116.71 KB
+  Dimensions: (1385, 974) | Format: PNG | Mode: RGBA
+----------------------------------------
+Screenshot 2026-06-02 155948.png - Size: 373.64 KB
+  Dimensions: (1384, 975) | Format: PNG | Mode: RGBA
+----------------------------------------
+Screenshot 2026-06-02 160010.png - Size: 329.29 KB
+  Dimensions: (1362, 973) | Format: PNG | Mode: RGBA
+----------------------------------------
+Screenshot 2026-06-02 160025.png - Size: 388.10 KB
+  Dimensions: (1380, 974) | Format: PNG | Mode: RGBA
+----------------------------------------
+WhatsApp Image 2026-06-02 at 4.04.48 PM.jpeg - Size: 98.78 KB
+  Dimensions: (900, 1600) | Format: JPEG | Mode: RGB
+----------------------------------------
+download (1).png - Size: 106.95 KB
+  Dimensions: (937, 653) | Format: PNG | Mode: RGBA
+----------------------------------------
+globe.svg - Size: 1.01 KB
+----------------------------------------
+python essentials.png - Size: 355.88 KB
+  Dimensions: (1069, 756) | Format: PNG | Mode: RGBA
+----------------------------------------
+vityarth-40M8Sm7KvEGk.png - Size: 357.76 KB
+  Dimensions: (1069, 756) | Format: PNG | Mode: RGBA
+----------------------------------------
+vityarth-WrG1kpXKYjO9.png - Size: 360.29 KB
+  Dimensions: (1069, 756) | Format: PNG | Mode: RGBA
+----------------------------------------

@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --font-serif: var(--font-serif);
+  --font-handwriting: var(--font-handwriting);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+:root {
+  --background: #ededed;
+  --foreground: #1a1a1a;
+
+  --card: #f5f0eb;
+  --card-foreground: #1a1a1a;
+
+  --primary: #7da2ce;
+  --primary-foreground: #ffffff;
+
+  --border: rgba(0, 0, 0, 0.06);
+
+  /* iOS Font System */
+  --font-body: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-handwriting: 'Patrick Hand', cursive;
+  --font-display: 'Lilita One', cursive;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+/* Custom Utilities */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.2) 2px, transparent 2px);
+  background-size: 32px 32px;
+}
+
+.photo-frame {
+  background: white;
+  padding: 8px;
+  padding-bottom: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.18), 0 4px 12px rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* realistic curled corners shadow for 3D paper look */
+.sticky-note-realistic {
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.01) !important;
+}
+.sticky-note-realistic::before,
+.sticky-note-realistic::after {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  bottom: 12px;
+  width: 45%;
+  height: 10px;
+  box-shadow: 0 10px 16px rgba(0, 0, 0, 0.16);
+  transition: all 0.3s ease;
+}
+.sticky-note-realistic::before {
+  left: 10px;
+  transform: skew(-6deg) rotate(-3deg);
+}
+.sticky-note-realistic::after {
+  right: 10px;
+  transform: skew(6deg) rotate(3deg);
+}
+
+/* Corkboard Workspace dot grid pattern in matching blue accent */
+.blueprint-board-bg {
+  background-color: var(--background);
+  background-image: radial-gradient(rgba(125, 162, 206, 0.15) 1.8px, transparent 1.8px);
+  background-size: 24px 24px;
+}
+
+/* Ripped Washi Tape style for sticky notes and paper notes */
+.washi-tape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  height: 18px;
+  width: 75px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  /* Jagged edge clip-path */
+  clip-path: polygon(
+    0% 12%, 8% 5%, 15% 10%, 25% 4%, 32% 12%, 40% 6%, 48% 11%, 55% 5%, 62% 10%, 72% 3%, 80% 11%, 88% 5%, 95% 10%, 100% 4%,
+    100% 92%, 92% 85%, 85% 91%, 76% 84%, 68% 90%, 60% 84%, 52% 92%, 45% 86%, 38% 91%, 28% 83%, 20% 89%, 12% 84%, 5% 92%, 0% 85%
+  );
+  border-left: 1px dashed rgba(0, 0, 0, 0.08);
+  border-right: 1px dashed rgba(0, 0, 0, 0.08);
+  z-index: 30;
+}
+
+/* Notebook paper details */
+.notebook-ruled {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 100% 28px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Review scroll container */
+.scroll-container {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  scroll-snap-type: x mandatory;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+.scroll-container > * {
+  scroll-snap-align: start;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+/* Floating animation for elements */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
